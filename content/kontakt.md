@@ -9,8 +9,18 @@ showTableOfContents: false
 showPagination: false
 ---
 
-Diese Seite ist ein privates Angebot ohne geschäftlichen Zweck. Ich verkaufe
-nichts, biete keine Dienstleistungen an und verdiene hier kein Geld.
+## Privates Angebot
+
+Diese Website ist ein rein privates, nicht-kommerzielles Projekt ohne
+geschäftlichen Zweck. Ich verkaufe hier nichts, biete keine Dienstleistungen
+an, schalte keine Werbung und erziele keinerlei Einnahmen.
+
+Die Beiträge erscheinen unregelmäßig und dokumentieren ausschließlich eigene
+technische Notizen, Hobby-Projekte und mein Ehrenamt – es handelt sich nicht
+um ein journalistisch-redaktionelles Angebot. Aus Gründen des Schutzes meiner
+Privatsphäre verzichte ich auf die Veröffentlichung einer privaten
+Postanschrift und bin für alle rechtlichen und inhaltlichen Anliegen direkt
+per E-Mail erreichbar.
 
 ## Erreichbarkeit
 

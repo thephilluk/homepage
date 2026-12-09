@@ -131,6 +131,19 @@ Zentrierter Text
 {{< /center >}}
 ```
 
+## Rechtliche Leitplanken
+
+Die Seite ist auf `/kontakt/` als rein privat, nicht-kommerziell und nicht
+redaktionell eingeordnet (deshalb kein Impressum mit Postanschrift).
+`/datenschutz/` geht von einer statischen Seite ohne Drittanbieter aus.
+
+Nicht einbauen, ohne vorher `/kontakt/` bzw. `/datenschutz/` anzupassen:
+
+- Monetarisierung jeder Art: Werbung, Affiliate-Links, Sponsoring, Spenden-Buttons
+- Externe Inhalte: Fonts, Skripte, CDNs, Tracker, Embeds (z. B. YouTube-iframes)
+
+DE- und EN-Kontaktseite (`kontakt.md` / `kontakt.en.md`) inhaltlich synchron halten.
+
 
 ---
 

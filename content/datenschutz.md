@@ -9,9 +9,9 @@ showTableOfContents: true
 robotsdisallow: true
 ---
 
-Version: 15.08.2026
+Version: 09.12.2026
 
-Diese Datenschutzerklärung gilt für die Nutzung von https://thephilluk.de. Sie informiert dich darüber, welche personenbezogenen Daten wir verarbeiten, zu welchem Zweck und auf welcher Rechtsgrundlage. Diese Erklärung wurde zuletzt zum unten genannten Datum aktualisiert.
+Diese Datenschutzerklärung gilt für die Nutzung von https://thephilluk.de. Sie informiert dich darüber, welche personenbezogenen Daten ich verarbeite, zu welchem Zweck und auf welcher Rechtsgrundlage. Diese Erklärung wurde zuletzt zum oben genannten Datum aktualisiert.
 
 ------------------------------------------------------------------------
 
@@ -23,9 +23,9 @@ Diese Datenschutzerklärung gilt für die Nutzung von https://thephilluk.de. Sie
 
 ## 2. Allgemeines zur Datenverarbeitung
 
-1\. Wir verarbeiten personenbezogene Daten unserer Nutzer grundsätzlich nur, soweit dies zur Bereitstellung einer funktionsfähigen Website sowie unserer Inhalte und Leistungen erforderlich ist.
+1\. Ich verarbeite personenbezogene Daten der Nutzer grundsätzlich nur, soweit dies zur Bereitstellung einer funktionsfähigen Website sowie meiner Inhalte erforderlich ist.
 
-2\. Die Verarbeitung personenbezogener Daten unserer Nutzer erfolgt regelmäßig nur nach Einwilligung des Nutzers oder auf Grundlage einer anderen gesetzlichen Erlaubnis nach Art. 6 DSGVO.
+2\. Die Verarbeitung personenbezogener Daten der Nutzer erfolgt regelmäßig nur nach Einwilligung des Nutzers oder auf Grundlage einer anderen gesetzlichen Erlaubnis nach Art. 6 DSGVO.
 
 ## 3. Hosting
 
@@ -35,7 +35,7 @@ Diese Datenschutzerklärung gilt für die Nutzung von https://thephilluk.de. Sie
 
 ## 4. Server-Log-Dateien
 
-1\. Der Provider der Seiten von https://thephilluk.de erhebt und speichert automatisch Informationen in sogenannten Server-Log-Dateien, die dein Browser automatisch an uns übermittelt.
+1\. Der Provider der Seiten von https://thephilluk.de erhebt und speichert automatisch Informationen in sogenannten Server-Log-Dateien, die dein Browser automatisch an mich übermittelt.
 
 2\. Dies sind: Browsertyp, verwendetes Betriebssystem, Referrer-URL, Hostname des zugreifenden Rechners, Uhrzeit der Serveranfrage und IP-Adresse. Eine Zusammenführung dieser Daten mit anderen Datenquellen findet nicht statt.
 
@@ -45,13 +45,13 @@ Diese Datenschutzerklärung gilt für die Nutzung von https://thephilluk.de. Sie
 
 1\. Diese Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Dienste. 
 
-2\. Für die Speicherung deiner Anzeigeeinstellung (heller oder dunkler Modus) wird der lokale Speicher deines Browsers (localStorage) genutzt. Diese Information verbleibt auf deinem Gerät und wird nicht an uns übertragen. Du kannst sie jederzeit über die Einstellungen deines Browsers löschen.
+2\. Für die Speicherung deiner Anzeigeeinstellung (heller oder dunkler Modus) wird der lokale Speicher deines Browsers (localStorage) genutzt. Diese Information verbleibt auf deinem Gerät und wird nicht an mich übertragen. Du kannst sie jederzeit über die Einstellungen deines Browsers löschen.
 
 3\. Es werden keine Inhalte von Drittanbietern nachgeladen – weder Schriftarten, noch Skripte oder Bilder von externen Servern.
 
 ## 6. Kontaktaufnahme per E-Mail
 
-1\. Wenn du uns per E-Mail kontaktierst, werden deine Angaben zur Bearbeitung der Anfrage gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.
+1\. Wenn du mich per E-Mail kontaktierst, werden deine Angaben zur Bearbeitung der Anfrage gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.
 
 2\. Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungsfristen entgegenstehen.
 
@@ -67,7 +67,7 @@ Diese Datenschutzerklärung gilt für die Nutzung von https://thephilluk.de. Sie
 
 ## 9. Änderungen der Erklärung
 
-1\. Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen umzusetzen.
+1\. Ich behalte mir vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen an dieser Website umzusetzen.
 
 2\. Für deinen erneuten Besuch von https://thephilluk.de gilt dann die neue Datenschutzerklärung. Das Datum der letzten Aktualisierung findest du am Anfang dieser Seite.
 
