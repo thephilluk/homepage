@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Täglich 00:05 UTC (01:05 MEZ / 02:05 MESZ), damit geplante Beiträge
+    # (publishDate/date) erscheinen und abgelaufene (expiryDate) verschwinden.
+    # Ohne timeZone in hugo.toml gilt ein reines Datum ab 00:00 UTC.
+    - cron: "5 0 * * *"
 
 jobs:
   deploy:
@@ -18,7 +23,9 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          # Fest statt 'latest': Ein neues Hugo-Release soll nicht unbemerkt
+          # den täglichen Build brechen. Beim Theme-Update bewusst anheben.
+          hugo-version: '0.172.0'
           extended: true
 
       - name: Build
@@ -31,19 +38,36 @@ jobs:
           chmod 600 ~/.ssh/id_ed25519
           ssh-keyscan -H "${{ secrets.SSH_HOST }}" >> ~/.ssh/known_hosts
 
+      # Zählt, was ein Deploy ändern würde. -c (Prüfsumme) ist Pflicht: Hugo
+      # schreibt bei jedem Build alle Dateien neu, nach Zeitstempel sähe
+      # rsync immer Änderungen. pipefail, damit ein Fehler von rsync den
+      # Schritt scheitern lässt statt still anzahl=0 zu liefern.
+      # Nur bei geplanten Läufen; Push und Handstart deployen wie bisher immer.
+      - name: Änderungen gegen Server prüfen
+        id: diff
+        if: github.event_name == 'schedule'
+        run: |
+          set -o pipefail
+          n=$(rsync -rcn --delete --itemize-changes \
+                -e "ssh -i ~/.ssh/id_ed25519" \
+                public/ "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:/srv/www/homepage-neu/" | wc -l)
+          echo "anzahl=$n" >> "$GITHUB_OUTPUT"
+          echo "Geänderte Einträge: $n"
+
       - name: Deploy
+        if: github.event_name != 'schedule' || steps.diff.outputs.anzahl != '0'
         run: |
           rsync -avz --delete \
             -e "ssh -i ~/.ssh/id_ed25519" \
             public/ "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:/srv/www/homepage-neu/"
 
       - name: Discord Notification
-        if: always()
+        if: failure() || cancelled() || github.event_name != 'schedule' || steps.diff.outputs.anzahl != '0'
         uses: sarisia/actions-status-discord@v1
         with:
           webhook: ${{ secrets.DISCORD_WEBHOOK }}
           status: ${{ job.status }}
           title: "thephilluk.de Deploy"
-          description: "Commit: ${{ github.event.head_commit.message }}"
+          description: "${{ github.event_name == 'schedule' && 'Geplanter Build: Beitrag veröffentlicht/abgelaufen' || format('Commit: {0}', github.event.head_commit.message) }}"
           color: 0x60a5fa
           username: GitHub Actions

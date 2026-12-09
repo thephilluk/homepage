@@ -95,6 +95,8 @@ hugo server -D          # erst lokal anschauen!
 git add themes/blowfish && git commit -m "Blowfish Update" && git push
 ```
 
+Die Hugo-Version ist in `.github/workflows/deploy.yml` fest eingetragen (`hugo-version`). Verlangt ein neues Blowfish eine neuere Hugo-Version, dort mit anheben und lokal mit derselben Version testen (`hugo version`).
+
 ---
 
 # Struktur
