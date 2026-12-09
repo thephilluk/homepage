@@ -41,9 +41,11 @@ Diese Datenschutzerklärung gilt für die Nutzung von https://thephilluk.de. Sie
 
 3\. Die Log-Dateien werden nach spätestens 14 Tagen gelöscht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren und stabilen Betrieb).
 
+4\. Zusätzlich werte ich die Log-Dateien aus, um zu sehen, wie oft welche Seiten aufgerufen werden. Dabei werden ausschließlich der Zeitpunkt des Aufrufs (auf die Stunde gerundet) und die aufgerufene Seite übernommen. IP-Adresse, Browser, Betriebssystem, Referrer und Hostname werden nicht übernommen. Die so entstehende Statistik lässt keinen Rückschluss auf einzelne Personen zu und wird unbefristet gespeichert. Rechtsgrundlage für die Auswertung ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Kenntnis der Nutzung meiner Website). Die Statistik wird nicht an Dritte weitergegeben.
+
 ## 5. Cookies und Tracking
 
-1\. Diese Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Dienste. 
+1\. Diese Website setzt keine Cookies und bindet keine externen Analyse- oder Tracking-Dienste ein. Zur reinen Zählung von Seitenaufrufen siehe Abschnitt 4.
 
 2\. Für die Speicherung deiner Anzeigeeinstellung (heller oder dunkler Modus) wird der lokale Speicher deines Browsers (localStorage) genutzt. Diese Information verbleibt auf deinem Gerät und wird nicht an mich übertragen. Du kannst sie jederzeit über die Einstellungen deines Browsers löschen.
 

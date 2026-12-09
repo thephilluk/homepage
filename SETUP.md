@@ -142,6 +142,11 @@ Nicht einbauen, ohne vorher `/kontakt/` bzw. `/datenschutz/` anzupassen:
 - Monetarisierung jeder Art: Werbung, Affiliate-Links, Sponsoring, Spenden-Buttons
 - Externe Inhalte: Fonts, Skripte, CDNs, Tracker, Embeds (z. B. YouTube-iframes)
 
+Aufrufstatistik (`/datenschutz/` Abschnitt 4.4): Die Auswertung der Server-Logs
+darf nur Seite und Zeitpunkt auf die Stunde gerundet übernehmen – keine IP,
+kein User-Agent, kein Referrer, kein Hostname. Sie läuft lokal auf dem Server,
+die Ergebnisse gehen an keinen externen Dienst.
+
 DE- und EN-Kontaktseite (`kontakt.md` / `kontakt.en.md`) inhaltlich synchron halten.
 
 
